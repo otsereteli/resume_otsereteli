@@ -122,7 +122,7 @@
 
     <section id="summary" aria-labelledby="summary-h">
       <h2 id="summary-h">Summary</h2>
-      <p>DevOps and QA engineer who owned cloud infrastructure, CI/CD, the iOS/Android release train, and backend test engineering at Sweenk, an AI-powered news startup, across a multi-service production platform. Previously spent seven years running 24/7 banking and payments infrastructure (ATM/POS acquiring operations and remote-banking systems) for Georgia's largest banks. Returned to tech in 2024 after an extended career break, retrained in DevOps, Python, and JavaScript, and went on to own the Sweenk platform end to end — from Terraform and secrets management to app-store releases and production database operations.</p>
+      <p>DevOps and QA engineer. At Sweenk, an AI news startup, worked on the Google Cloud infrastructure (Terraform), CI/CD pipelines, iOS/Android releases, and backend tests. Before that, seven years in banking and payments operations in Georgia (ATM/POS acquiring and remote banking). Back in tech since 2024, after a long career break.</p>
     </section>
 
     <section id="skills" aria-labelledby="skills-h">
@@ -202,15 +202,14 @@
           <span class="role-date"><time datetime="2024-12">Dec 2024</time> &ndash; <time datetime="2026-07">Jul 2026</time></span>
         </div>
         <ul>
-          <li>Owned the company's cloud platform as primary author of its Terraform monorepo (127 of 148 commits): Cloud Run services, Cloud SQL PostgreSQL, Cloud Tasks and Cloud Scheduler, IAM, DNS, and Cloud Build, organized into reusable modules and per-service stacks that replaced the original Pulumi setup.</li>
-          <li>Owned the mobile release train for the company's Flutter app: cut every release from v2.0 through v4.4 across the development &rarr; staging &rarr; main promotion flow, and maintained 4 Codemagic CI/CD pipelines covering iOS/Android code signing and App Store / Play Store publishing.</li>
-          <li>Moved every secret out of Terraform state and tfvars into Secret Manager as the single source of truth, and set up keyless GitHub Actions deployments to GCP through Workload Identity Federation, removing long-lived service-account keys from CI.</li>
-          <li>Stood up the code-quality program (SonarCloud quality gates wired into GitHub Actions CI with coverage reporting) and drove a sustained test-engineering push on the 180+-file backend suite: integration, RBAC, and end-to-end coverage plus import-time mocking infrastructure.</li>
-          <li>Took ownership of the in-house news-ingestion platform as lead engineer (173 of 300 commits): built 13 durable Hatchet workflows, the FastAPI admin API, and a 5-screen Next.js admin portal solo.</li>
-          <li>Selected the production embedding model through an offline 16-configuration benchmark over a 20,813-article labeled corpus, where the chosen model scored B&sup3; F1 0.933 against the incumbent's 0.850.</li>
-          <li>Migrated background pipelines from Redis to Google Cloud Tasks, owning the work from design spec through implementation, and cut idle cloud spend by scaling the production API to zero.</li>
-          <li>Sole author of the public-web Firebase Cloud Functions service and the Node.js/Express meta-server on Firebase App Hosting that rendered Open Graph link previews and app-install banners: 321 lines of server code backed by 895 lines of tests.</li>
-          <li>Automated and documented Cloud SQL database operations (initialization, backup/restore, staging-from-production synchronization) and ran dry-run-gated data cleanups that kept PostgreSQL and Firebase Auth in sync.</li>
+          <li>Wrote most of the company's Terraform code for Google Cloud (Cloud Run, Cloud SQL, Cloud Tasks, Cloud Scheduler, IAM, DNS, Cloud Build). It replaced the earlier Pulumi setup.</li>
+          <li>Ran the releases of the Flutter app, v2.0 to v4.4, and maintained 4 Codemagic pipelines for iOS/Android signing and App Store / Play Store publishing.</li>
+          <li>Moved secrets out of Terraform into Secret Manager, and set up GitHub Actions deployments to GCP without long-lived service-account keys.</li>
+          <li>Added SonarCloud quality checks and coverage reports to CI, and wrote integration, permission and end-to-end tests for the backend.</li>
+          <li>Main developer of the news-ingestion service: 13 Hatchet workflows, a FastAPI admin API, and a small Next.js admin portal.</li>
+          <li>Moved background jobs from Redis to Google Cloud Tasks, and set the production API to scale to zero to save idle costs.</li>
+          <li>Wrote the Firebase Cloud Functions service and a small Node.js server for link previews and app-install banners, with tests.</li>
+          <li>Scripted and documented Cloud SQL tasks (setup, backup/restore, copying production data to staging), and ran data cleanups with a dry run first.</li>
         </ul>
       </article>
 
